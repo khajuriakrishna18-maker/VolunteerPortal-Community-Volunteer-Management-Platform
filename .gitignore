@@ -1,0 +1,7 @@
+node_modules/
+.env
+API_TEST_EXAMPLES.md
+MODELS_USAGE.md
+EMAIL_VERIFICATION_GUIDE.md
+QUICK_START_EMAIL_VERIFICATION.md
+/frontend/src/.env

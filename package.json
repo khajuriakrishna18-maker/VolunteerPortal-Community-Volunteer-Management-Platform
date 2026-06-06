@@ -1,0 +1,39 @@
+{
+  "name": "volunteer-application",
+  "version": "1.0.0",
+  "description": "EPICS Project",
+  "type": "module",
+  "main": "backend/src/index.js",
+  "scripts": {
+    "dev": "nodemon backend/src/index.js",
+    "start": "node backend/src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nishesh1708/Volunteer-Application.git"
+  },
+  "keywords": [
+    "EPICS",
+    "JS"
+  ],
+  "author": "Samarth Srivastava",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Nishesh1708/Volunteer-Application/issues"
+  },
+  "homepage": "https://github.com/Nishesh1708/Volunteer-Application#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.9.6",
+    "nodemailer": "^8.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "prettier": "^3.4.2"
+  }
+}
