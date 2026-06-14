@@ -1,39 +1,32 @@
 {
   "name": "volunteer-application",
   "version": "1.0.0",
-  "description": "EPICS Project",
+  "description": "VolunteerPortal — a community-powered volunteer management platform (React + Express + MongoDB).",
+  "private": true,
   "type": "module",
-  "main": "backend/src/index.js",
   "scripts": {
-    "dev": "nodemon backend/src/index.js",
-    "start": "node backend/src/index.js"
+    "install:all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "start": "npm run start --prefix backend",
+    "build": "npm run build --prefix frontend",
+    "lint": "npm run lint --prefix frontend"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Nishesh1708/Volunteer-Application.git"
+    "url": "git+https://github.com/khajuriakrishna18-maker/VolunteerPortal-Community-Volunteer-Management-Platform.git"
   },
   "keywords": [
-    "EPICS",
-    "JS"
+    "volunteer",
+    "react",
+    "express",
+    "mongodb",
+    "nodejs"
   ],
   "author": "Samarth Srivastava",
-  "license": "ISC",
+  "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Nishesh1708/Volunteer-Application/issues"
+    "url": "https://github.com/khajuriakrishna18-maker/VolunteerPortal-Community-Volunteer-Management-Platform/issues"
   },
-  "homepage": "https://github.com/Nishesh1708/Volunteer-Application#readme",
-  "dependencies": {
-    "bcrypt": "^6.0.0",
-    "cookie-parser": "^1.4.7",
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.7",
-    "express": "^5.2.1",
-    "jsonwebtoken": "^9.0.3",
-    "mongoose": "^8.9.6",
-    "nodemailer": "^8.0.1"
-  },
-  "devDependencies": {
-    "nodemon": "^3.1.11",
-    "prettier": "^3.4.2"
-  }
+  "homepage": "https://github.com/khajuriakrishna18-maker/VolunteerPortal-Community-Volunteer-Management-Platform#readme"
 }

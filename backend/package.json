@@ -1,16 +1,20 @@
 {
-  "name": "backend",
+  "name": "volunteer-application-backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "Express + MongoDB REST API for VolunteerPortal.",
   "main": "./src/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "nodemon src/index.js",
     "start": "node src/index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "express",
+    "mongodb",
+    "rest-api",
+    "volunteer"
+  ],
+  "author": "Samarth Srivastava",
+  "license": "MIT",
   "type": "module",
   "dependencies": {
     "bcrypt": "^6.0.0",
